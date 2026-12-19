@@ -7,31 +7,39 @@
   <title>Progability Sistemas Ltda — Defensive cybersecurity, Rio de Janeiro</title>
   <meta name="description"
     content="Progability Sistemas Ltda is a Brazilian cybersecurity consultancy focused on attack-surface management, endpoint detection and response, and vulnerability prioritization.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#F5F4F0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#15171C" media="(prefers-color-scheme: dark)">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,600&family=Public+Sans:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&family=Inter:wght@400;500;600&display=swap"
     rel="stylesheet">
   <style>
     :root {
-      --paper: #F6F7F9;
+      --paper: #F5F4F0;
       --surface: #FFFFFF;
-      --ink: #18202E;
-      --muted: #556070;
-      --rule: #D8DDE4;
-      --accent: #23617F;
-      --serif: "Literata", Georgia, "Times New Roman", serif;
-      --sans: "Public Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      --ink: #15171C;
+      --muted: #5A5D66;
+      --rule: #E4E2DC;
+      --accent: #8E2F6E;
+      --mark: #8E2F6E;
+      --display: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     }
 
+    /* Dark grounds: plum night for the mark and full stop
+       (4.4:1 on ink); a step lighter for links, so text
+       clears 4.5:1. */
     @media (prefers-color-scheme: dark) {
       :root {
-        --paper: #12171F;
-        --surface: #1A212C;
-        --ink: #E7EAEE;
-        --muted: #9AA4B2;
-        --rule: #2D3644;
-        --accent: #7DB8D6;
+        --paper: #15171C;
+        --surface: #1E2027;
+        --ink: #EDEBE6;
+        --muted: #A3A6AE;
+        --rule: #2E313A;
+        --accent: #BF69A5;
+        --mark: #BA5E9F;
       }
     }
 
@@ -58,15 +66,45 @@
 
     h1,
     h2 {
-      font-family: var(--serif);
-      font-weight: 600;
+      font-family: var(--display);
+      font-weight: 700;
       line-height: 1.2;
+      letter-spacing: -0.02em;
       margin: 0;
     }
 
     h1 {
       font-size: clamp(2rem, 5vw, 2.75rem);
-      letter-spacing: -0.01em;
+    }
+
+    /* Lockup: mark 1.05x the wordmark size, gap 0.38x */
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.7rem;
+      margin-bottom: 2.75rem;
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .brand svg {
+      width: 2rem;
+      height: 2rem;
+      flex-shrink: 0;
+      color: var(--mark);
+    }
+
+    .brand .word {
+      font: 600 1.875rem/1 var(--display);
+      letter-spacing: -0.03em;
+    }
+
+    .brand .dot {
+      display: inline-block;
+      width: 0.19em;
+      height: 0.19em;
+      margin-left: 0.05em;
+      background: var(--mark);
     }
 
     h2 {
@@ -179,6 +217,16 @@
 <body>
   <main>
     <header>
+      <a class="brand" href="/" aria-label="Progability, home">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="5">
+            <rect x="2.5" y="2.5" width="95" height="95"></rect>
+            <circle cx="50" cy="50" r="34"></circle>
+            <path d="M50 16 V50 H84"></path>
+          </g>
+        </svg>
+        <span class="word">progability<span class="dot"></span></span>
+      </a>
       <h1>Progability Sistemas Ltda</h1>
       <p class="lede">An independent cybersecurity consultancy in Rio de Janeiro. We help organizations see their
         external attack surface, run their endpoint defenses well, and fix the vulnerabilities that matter first.</p>
