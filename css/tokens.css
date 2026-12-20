@@ -1,0 +1,78 @@
+/* Progability brand tokens — generated from tokens.json. Light is the default;
+   dark applies with [data-theme="dark"] or the OS setting unless [data-theme="light"]. */
+:root {
+  /* palette */
+  --pg-plum: #8E2F6E;
+  --pg-plum-night: #BA5E9F;
+  --pg-ink: #15171C;
+  --pg-ink-raised: #1E2027;
+  --pg-paper: #F5F4F0;
+  --pg-white: #FFFFFF;
+  --pg-mist: #F1E6EE;
+  --pg-slate: #5A5D66;
+  --pg-line: #E4E2DC;
+  --pg-on-dark: #EDEBE6;
+  --pg-on-dark-muted: #A3A6AE;
+  --pg-line-dark: #2C2F37;
+
+  /* roles (light) */
+  --pg-bg: var(--pg-paper);
+  --pg-surface: var(--pg-white);
+  --pg-tint: var(--pg-mist);
+  --pg-text: var(--pg-ink);
+  --pg-text-muted: var(--pg-slate);
+  --pg-border: var(--pg-line);
+  --pg-accent: var(--pg-plum);        /* mark, rules, buttons */
+  --pg-accent-text: var(--pg-plum);   /* links, accent text */
+  --pg-link-underline: var(--pg-plum);
+  --pg-on-accent: var(--pg-white);
+
+  /* type */
+  --pg-font-heading: "Manrope", system-ui, sans-serif;
+  --pg-font-body: "Inter", system-ui, sans-serif;
+  --pg-tracking-heading: -0.02em;
+  --pg-tracking-label: 0.08em;
+
+  --pg-size-display: 48px;
+  --pg-size-h1: 32px;
+  --pg-size-h2: 24px;
+  --pg-size-h3: 18px;
+  --pg-size-body: 15px;
+  --pg-size-small: 13px;
+  --pg-size-label: 12px;
+
+  /* shape and space */
+  --pg-radius-card: 14px;
+  --pg-radius-small: 10px;
+  --pg-radius-control: 8px;
+  --pg-space-1: 4px;  --pg-space-2: 8px;  --pg-space-3: 12px; --pg-space-4: 16px;
+  --pg-space-5: 24px; --pg-space-6: 32px; --pg-space-7: 40px; --pg-space-8: 64px;
+}
+
+:root[data-theme="dark"] {
+  --pg-bg: var(--pg-ink);
+  --pg-surface: var(--pg-ink-raised);
+  --pg-tint: #2A1F28;
+  --pg-text: var(--pg-on-dark);
+  --pg-text-muted: var(--pg-on-dark-muted);
+  --pg-border: var(--pg-line-dark);
+  --pg-accent: var(--pg-plum-night);
+  --pg-accent-text: var(--pg-on-dark);
+  --pg-link-underline: var(--pg-plum-night);
+  --pg-on-accent: var(--pg-ink);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --pg-bg: var(--pg-ink);
+    --pg-surface: var(--pg-ink-raised);
+    --pg-tint: #2A1F28;
+    --pg-text: var(--pg-on-dark);
+    --pg-text-muted: var(--pg-on-dark-muted);
+    --pg-border: var(--pg-line-dark);
+    --pg-accent: var(--pg-plum-night);
+    --pg-accent-text: var(--pg-on-dark);
+    --pg-link-underline: var(--pg-plum-night);
+    --pg-on-accent: var(--pg-ink);
+  }
+}

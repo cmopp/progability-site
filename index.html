@@ -4,179 +4,88 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Progability Sistemas Ltda — Defensive cybersecurity, Rio de Janeiro</title>
+  <title>Progability Sistemas Ltda. — Defensive cybersecurity, Rio de Janeiro</title>
   <meta name="description"
-    content="Progability Sistemas Ltda is a Brazilian cybersecurity consultancy focused on attack-surface management, endpoint detection and response, and vulnerability prioritization.">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    content="Progability Sistemas Ltda. is a Brazilian cybersecurity consultancy focused on attack-surface management, endpoint detection and response, and vulnerability prioritization.">
   <meta name="theme-color" content="#F5F4F0" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#15171C" media="(prefers-color-scheme: dark)">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&family=Inter:wght@400;500;600&display=swap"
-    rel="stylesheet">
+  <link rel="icon" href="assets/logo/favicon/favicon.ico" sizes="any">
+  <link rel="icon" href="assets/logo/favicon/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/logo/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" href="assets/fonts/web/Manrope-VF.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/web/Inter-VF.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- Brand kit files, copied verbatim from progability-brand:
+       css/tokens.css (tokens/), css/brand.css (web/). -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/brand.css">
   <style>
-    :root {
-      --paper: #F5F4F0;
-      --surface: #FFFFFF;
-      --ink: #15171C;
-      --muted: #5A5D66;
-      --rule: #E4E2DC;
-      --accent: #8E2F6E;
-      --mark: #8E2F6E;
-      --display: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    }
-
-    /* Dark grounds: plum night for the mark and full stop
-       (4.4:1 on ink); a step lighter for links, so text
-       clears 4.5:1. */
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --paper: #15171C;
-        --surface: #1E2027;
-        --ink: #EDEBE6;
-        --muted: #A3A6AE;
-        --rule: #2E313A;
-        --accent: #BF69A5;
-        --mark: #BA5E9F;
-      }
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      -webkit-text-size-adjust: 100%;
-    }
-
+    /* Page layout on top of the kit. Colors come only from
+       the kit's role variables, so dark mode follows them. */
     body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--ink);
-      font: 400 1.0625rem/1.6 var(--sans);
+      font-size: 17px;
+      line-height: 1.6;
     }
 
     main {
       max-width: 44rem;
       margin: 0 auto;
-      padding: 4.5rem 1.5rem 3rem;
+      padding: 72px 24px 48px;
     }
 
-    h1,
-    h2 {
-      font-family: var(--display);
-      font-weight: 700;
-      line-height: 1.2;
-      letter-spacing: -0.02em;
-      margin: 0;
+    .pg-logo {
+      margin-bottom: 40px;
     }
 
     h1 {
-      font-size: clamp(2rem, 5vw, 2.75rem);
-    }
-
-    /* Lockup: mark 1.05x the wordmark size, gap 0.38x */
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.7rem;
-      margin-bottom: 2.75rem;
-      color: var(--ink);
-      text-decoration: none;
-    }
-
-    .brand svg {
-      width: 2rem;
-      height: 2rem;
-      flex-shrink: 0;
-      color: var(--mark);
-    }
-
-    .brand .word {
-      font: 600 1.875rem/1 var(--display);
-      letter-spacing: -0.03em;
-    }
-
-    .brand .dot {
-      display: inline-block;
-      width: 0.19em;
-      height: 0.19em;
-      margin-left: 0.05em;
-      background: var(--mark);
+      font-size: clamp(32px, 5vw, 44px);
     }
 
     h2 {
-      font-size: 1.375rem;
-      margin-bottom: 0.75rem;
+      margin-bottom: 12px;
     }
 
     p {
-      margin: 0 0 1rem;
+      margin: 0 0 16px;
     }
 
-    .lede {
-      font-size: 1.1875rem;
-      color: var(--muted);
-      margin-top: 1rem;
-      max-width: 36rem;
+    .pg-lead {
+      font-size: 19px;
+      margin-top: 16px;
     }
 
     section {
-      margin-top: 3.25rem;
+      margin-top: 48px;
     }
 
-    a {
-      color: var(--accent);
-      text-underline-offset: 0.15em;
-    }
-
-    a:focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 3px;
-      border-radius: 2px;
-    }
-
-    /* Company register: the one emphasized element on the page */
+    /* Company details: set apart with a mist panel */
     .register {
-      margin-top: 2.5rem;
-      background: var(--surface);
-      border: 1px solid var(--rule);
-      border-left: 4px solid var(--accent);
-      padding: 1.5rem 1.75rem;
+      margin-top: 40px;
+      background: var(--pg-tint);
+      border-radius: var(--pg-radius-card);
+      padding: 24px 28px;
     }
 
     .register h2 {
-      font-size: 1.125rem;
+      font-size: var(--pg-size-h3);
+      margin: 0;
     }
 
     .register dl {
       display: grid;
       grid-template-columns: 11rem 1fr;
-      gap: 0.6rem 1.25rem;
-      margin: 1rem 0 0;
+      gap: 8px 20px;
+      margin: 16px 0 0;
     }
 
     .register dt {
-      color: var(--muted);
-      font-size: 0.9375rem;
+      color: var(--pg-text-muted);
+      font-size: 15px;
     }
 
     .register dd {
       margin: 0;
       font-weight: 500;
-    }
-
-    @media (max-width: 34rem) {
-      .register dl {
-        grid-template-columns: 1fr;
-        gap: 0.15rem;
-      }
-
-      .register dd {
-        margin-bottom: 0.75rem;
-      }
     }
 
     ul.services {
@@ -186,12 +95,12 @@
     }
 
     ul.services li {
-      padding: 0.9rem 0;
-      border-top: 1px solid var(--rule);
+      padding: 16px 0;
+      border-top: 1px solid var(--pg-border);
     }
 
     ul.services li:last-child {
-      border-bottom: 1px solid var(--rule);
+      border-bottom: 1px solid var(--pg-border);
     }
 
     ul.services strong {
@@ -200,16 +109,39 @@
     }
 
     ul.services span {
-      color: var(--muted);
+      color: var(--pg-text-muted);
     }
 
     footer {
       max-width: 44rem;
       margin: 0 auto;
-      padding: 1.5rem 1.5rem 3rem;
-      color: var(--muted);
-      font-size: 0.875rem;
-      border-top: 1px solid var(--rule);
+      padding: 24px 24px 48px;
+      color: var(--pg-text-muted);
+      font-size: 14px;
+      border-top: 1px solid var(--pg-border);
+    }
+
+    @media (max-width: 34rem) {
+      main {
+        padding-top: 48px;
+      }
+
+      .pg-logo {
+        height: 28px;
+      }
+
+      .register {
+        padding: 20px;
+      }
+
+      .register dl {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+
+      .register dd {
+        margin-bottom: 12px;
+      }
     }
   </style>
 </head>
@@ -217,18 +149,12 @@
 <body>
   <main>
     <header>
-      <a class="brand" href="/" aria-label="Progability, home">
-        <svg viewBox="0 0 100 100" aria-hidden="true">
-          <g fill="none" stroke="currentColor" stroke-width="5">
-            <rect x="2.5" y="2.5" width="95" height="95"></rect>
-            <circle cx="50" cy="50" r="34"></circle>
-            <path d="M50 16 V50 H84"></path>
-          </g>
-        </svg>
-        <span class="word">progability<span class="dot"></span></span>
+      <a class="pg-logo" href="/">
+        <img class="on-light" src="assets/logo/svg/horizontal-light.svg" alt="Progability" width="179" height="32">
+        <img class="on-dark" src="assets/logo/svg/horizontal-dark.svg" alt="Progability" width="179" height="32">
       </a>
-      <h1>Progability Sistemas Ltda</h1>
-      <p class="lede">An independent cybersecurity consultancy in Rio de Janeiro. We help organizations see their
+      <h1>Progability Sistemas Ltda.</h1>
+      <p class="pg-lead">An independent cybersecurity consultancy in Rio de Janeiro. We help organizations see their
         external attack surface, run their endpoint defenses well, and fix the vulnerabilities that matter first.</p>
     </header>
 
@@ -236,7 +162,7 @@
       <h2 id="reg-title">Company details</h2>
       <dl>
         <dt>Legal name</dt>
-        <dd>Progability Sistemas Ltda</dd>
+        <dd>Progability Sistemas Ltda.</dd>
         <dt>Legal form</dt>
         <dd>Sociedade Limitada Unipessoal (single-member limited liability company)</dd>
         <dt>CNPJ</dt>
