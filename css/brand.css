@@ -13,6 +13,9 @@ html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0; background: var(--pg-bg); color: var(--pg-text);
   font: 400 var(--pg-size-body)/1.55 var(--pg-font-body);
+  /* Inter's display spacing (opsz 32) at every size: tighter than
+     its text default, matching Inter Display in Office files. */
+  font-variation-settings: "opsz" 32;
   -webkit-font-smoothing: antialiased;
 }
 h1, h2, h3, h4 { font-family: var(--pg-font-heading); letter-spacing: var(--pg-tracking-heading); margin: 0; }
