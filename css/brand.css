@@ -67,8 +67,11 @@ a:hover { text-decoration-thickness: 2px; }
 .pg-callout { background: var(--pg-tint); border-radius: var(--pg-radius-small); padding: var(--pg-space-4) var(--pg-space-5); }
 .pg-rule { height: 2px; background: var(--pg-accent); border: 0; margin: 0; }
 .pg-btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: var(--pg-radius-control);
-  font: 500 15px/1 var(--pg-font-body); text-decoration: none; cursor: pointer; border: 1px solid transparent; }
-.pg-btn--primary { background: var(--pg-accent); color: var(--pg-on-accent); }
+  font: 500 15px/1 var(--pg-font-body); font-variation-settings: "opsz" 32; /* the font shorthand resets it */
+  text-decoration: none; cursor: pointer; border: 1px solid transparent; }
+/* Plum with white text in both themes (7.5:1). Text on plum night
+   stops at 4.4:1, too low at this size. */
+.pg-btn--primary { background: var(--pg-plum); color: var(--pg-white); }
 .pg-btn--primary:hover { filter: brightness(1.08); }
 .pg-btn--ghost { background: transparent; color: var(--pg-text); border-color: var(--pg-border); }
 .pg-btn--ghost:hover { border-color: var(--pg-text-muted); }
